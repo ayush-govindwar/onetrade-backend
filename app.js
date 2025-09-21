@@ -6,12 +6,10 @@ const { supabase } = require('./lib/supabase');
 const weatherCronService = require('./lib/weatherCron');
 const newsCronService = require('./lib/newsCron');
 const qrCronService = require('./lib/qrCron');
-const witsCronService = require('./lib/witsCron');
 const workerPool = require('./lib/workerPool');
 const { getQueueStats } = require('./lib/weatherQueue');
 const { getQueueStats: getNewsQueueStats } = require('./lib/newsQueue');
 const { getQueueStats: getQRQueueStats } = require('./lib/qrQueue');
-const { getQueueStats: getWITSQueueStats } = require('./lib/witsQueue');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -27,7 +25,6 @@ app.get('/health', async (req, res) => {
     const weatherQueueStats = await getQueueStats();
     const newsQueueStats = await getNewsQueueStats();
     const qrQueueStats = await getQRQueueStats();
-    const witsQueueStats = await getWITSQueueStats();
     const workerStatus = await workerPool.getStatus();
     
     res.json({
@@ -37,7 +34,6 @@ app.get('/health', async (req, res) => {
       weatherQueue: weatherQueueStats,
       newsQueue: newsQueueStats,
       qrQueue: qrQueueStats,
-      witsQueue: witsQueueStats,
       workers: workerStatus,
       environment: process.env.NODE_ENV || 'development'
     });
@@ -448,9 +444,11 @@ app.post('/api/qr/collect', async (req, res) => {
     
     console.log('Manual immediate QR collection triggered');
     
-    // Collect QR data directly
+    // Collect QR data directly with India-Singapore focus
     const qrData = await qrService.getQuantitativeRestrictions({
-      limit: 20,
+      limit: 50,
+      country: 'IN', // Focus on India
+      status: 'active'
     });
     
     let savedCount = 0;
@@ -472,6 +470,32 @@ app.post('/api/qr/collect', async (req, res) => {
     res.status(500).json({ 
       success: false,
       error: 'Failed to collect QR data immediately',
+      message: error.message
+    });
+  }
+});
+
+
+// Clear all QR data
+app.post('/api/qr/clear-all', async (req, res) => {
+  try {
+    const QRDataService = require('./services/qrDataService');
+    const qrDataService = new QRDataService();
+    
+    console.log('Clearing all QR data...');
+    const deletedCount = await qrDataService.clearAllQRData();
+    
+    res.json({
+      success: true,
+      message: 'All QR data cleared successfully',
+      deletedCount: deletedCount,
+      timestamp: new Date().toISOString()
+    });
+  } catch (error) {
+    console.error('Error clearing all QR data:', error);
+    res.status(500).json({ 
+      success: false,
+      error: 'Failed to clear all QR data',
       message: error.message
     });
   }
@@ -527,14 +551,10 @@ app.get('/api/wits/stats', async (req, res) => {
 
 app.get('/api/wits/status', async (req, res) => {
   try {
-    const witsQueueStats = await getWITSQueueStats();
     const workerStatus = await workerPool.getStatus();
-    const cronStatus = witsCronService.getStatus();
     
     res.json({
-      queue: witsQueueStats,
-      workers: workerStatus.witsWorkers,
-      cron: cronStatus,
+      message: 'WITS service is running in manual mode only',
       timestamp: new Date().toISOString()
     });
   } catch (error) {
@@ -546,21 +566,35 @@ app.get('/api/wits/status', async (req, res) => {
 // Manual trigger for testing
 app.post('/api/wits/trigger', async (req, res) => {
   try {
-    const { addWITSCollectionJob } = require('./lib/witsQueue');
+    const WITSService = require('./services/witsService');
+    const WITSDataService = require('./services/witsDataService');
     
     console.log('Manual WITS collection triggered');
-    await addWITSCollectionJob({
-      reporter: 'IN',
-      partner: 'SG',
-      product: '10',
+    const witsService = new WITSService();
+    const witsDataService = new WITSDataService();
+    
+    // Collect WITS data directly
+    const requestParams = {
+      reporter: 'India',
+      partner: 'Singapore',
+      product: 'Other cereals',
       year: new Date().getFullYear() - 1,
-      indicator: 'TRA',
-      limit: 50
-    });
+      datatype: 'reported'
+    };
+    
+    const witsData = await witsService.getTradeData(requestParams);
+    
+    let savedCount = 0;
+    if (witsData.results && witsData.results.length > 0) {
+      const savedWITS = await witsDataService.saveMultipleWITSData(witsData.results);
+      savedCount = savedWITS.count || savedWITS.length;
+    }
     
     res.json({
       success: true,
-      message: 'WITS collection job triggered manually',
+      message: 'WITS collection completed manually',
+      recordsFound: witsData.results ? witsData.results.length : 0,
+      recordsSaved: savedCount,
       timestamp: new Date().toISOString()
     });
   } catch (error) {
@@ -602,11 +636,11 @@ app.get('/api/wits/test', async (req, res) => {
 // Manual trigger for immediate WITS collection (bypasses queue)
 app.post('/api/wits/collect', async (req, res) => {
   try {
-    console.log('🎯 /api/wits/collect endpoint called');
+    console.log(' /api/wits/collect endpoint called');
     const WITSService = require('./services/witsService');
     const WITSDataService = require('./services/witsDataService');
     
-    console.log('📦 Services required successfully');
+    console.log(' Services required successfully');
     const witsService = new WITSService();
     const witsDataService = new WITSDataService();
     
@@ -621,12 +655,12 @@ app.post('/api/wits/collect', async (req, res) => {
       datatype: 'reported'
     };
     
-    console.log('📋 Request parameters:', requestParams);
-    console.log('🔄 Calling witsService.getTradeData...');
+    console.log(' Request parameters:', requestParams);
+    console.log(' Calling witsService.getTradeData...');
     
     const witsData = await witsService.getTradeData(requestParams);
     
-    console.log('✅ WITS data received:', witsData);
+    console.log(' WITS data received:', witsData);
     
     let savedCount = 0;
     if (witsData.results && witsData.results.length > 0) {
@@ -737,7 +771,6 @@ process.on('SIGINT', async () => {
   weatherCronService.stop();
   newsCronService.stop();
   qrCronService.stop();
-  witsCronService.stop();
   await workerPool.stop();
   await prismaService.disconnect();
   process.exit(0);
@@ -748,7 +781,6 @@ process.on('SIGTERM', async () => {
   weatherCronService.stop();
   newsCronService.stop();
   qrCronService.stop();
-  witsCronService.stop();
   await workerPool.stop();
   await prismaService.disconnect();
   process.exit(0);
@@ -764,7 +796,6 @@ async function startServer() {
     weatherCronService.start();
     newsCronService.start();
     qrCronService.start();
-    witsCronService.start();
     await workerPool.start();
     
     // Start Express server

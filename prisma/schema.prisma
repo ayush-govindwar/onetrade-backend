@@ -1,0 +1,164 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("users")
+}
+
+model WeatherData {
+  id               String   @id @default(cuid())
+  
+  // Location information
+  locationName     String   @map("location_name")
+  locationRegion   String   @map("location_region")
+  locationCountry  String   @map("location_country")
+  locationLat      Float    @map("location_lat")
+  locationLng      Float    @map("location_lng")
+  timezoneId       String   @map("timezone_id")
+  localtime        String   @map("localtime")
+  
+  // Current weather data
+  lastUpdated      String   @map("last_updated")
+  tempC            Float    @map("temp_c")
+  feelslikeC       Float    @map("feelslike_c")
+  conditionText    String   @map("condition_text")
+  windKph          Float    @map("wind_kph")
+  gustKph          Float    @map("gust_kph")
+  windDegree       Int      @map("wind_degree")
+  pressureMb       Float    @map("pressure_mb")
+  precipMm         Float    @map("precip_mm")
+  humidity         Int      @map("humidity")
+  cloud            Int      @map("cloud")
+  uv               Float    @map("uv")
+  
+  // Metadata
+  dataSource       String   @map("data_source")
+  collectedAt      DateTime @map("collected_at")
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  // Index for efficient querying
+  @@index([locationCountry, createdAt])
+  @@index([locationLat, locationLng, createdAt])
+  @@map("weather_data")
+}
+
+model NewsData {
+  id               String   @id @default(cuid())
+  
+  // News article information
+  title            String
+  description      String?
+  content          String?
+  url              String   @unique
+  imageUrl         String?  @map("image_url")
+  publishedAt      DateTime @map("published_at")
+  sourceName       String   @map("source_name")
+  sourceUrl        String?  @map("source_url")
+  language         String   @default("en")
+  
+  // Marine route specific data
+  keywords         String[] // Array of matched keywords
+  relevanceScore   Float    @map("relevance_score") // 0-1 score based on keyword matches
+  category         String   @default("marine_route") // Category for filtering
+  
+  // Metadata
+  dataSource       String   @map("data_source") @default("newsdata.io")
+  collectedAt      DateTime @map("collected_at")
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  // Index for efficient querying
+  @@index([publishedAt, createdAt])
+  @@index([category, relevanceScore])
+  @@index([keywords])
+  @@map("news_data")
+}
+
+model QRData {
+  id                     String   @id @default(cuid())
+  
+  // WTO QR API data
+  wtoId                  String   @unique @map("wto_id")
+  country                String
+  countryCode            String   @map("country_code")
+  product                String
+  productCode            String   @map("product_code")
+  measureType            String   @map("measure_type")
+  measureDescription     String?  @map("measure_description")
+  wtoJustification       String?  @map("wto_justification")
+  nationalLegalBasis     String?  @map("national_legal_basis")
+  administrativeMechanism String? @map("administrative_mechanism")
+  status                 String   @default("active")
+  effectiveDate          DateTime @map("effective_date")
+  expiryDate             DateTime? @map("expiry_date")
+  lastUpdated            DateTime @map("last_updated")
+  
+  // Metadata
+  dataSource             String   @map("data_source") @default("wto-qr-api")
+  collectedAt            DateTime @map("collected_at")
+  createdAt              DateTime @default(now()) @map("created_at")
+
+  // Index for efficient querying
+  @@index([countryCode, status])
+  @@index([productCode, status])
+  @@index([status, effectiveDate])
+  @@index([lastUpdated])
+  @@map("qr_data")
+}
+
+model WITSData {
+  id                     String   @id @default(cuid())
+  
+  // WITS API data
+  witsId                 String   @unique @map("wits_id")
+  reporterCountry        String   @map("reporter_country")
+  reporterCountryCode    String   @map("reporter_country_code")
+  partnerCountry         String   @map("partner_country")
+  partnerCountryCode     String   @map("partner_country_code")
+  product                String
+  productCode            String   @map("product_code")
+  productDescription     String?  @map("product_description")
+  indicator              String   // e.g., "TRN", "TAR", "TRA"
+  indicatorDescription   String?  @map("indicator_description")
+  year                   Int
+  value                  Float?   // The actual data value
+  unit                   String?  // e.g., "Percentage", "USD", "Metric Tons"
+  frequency              String?  // e.g., "Annual", "Monthly"
+  
+  // Trade flow direction
+  flowType               String?  @map("flow_type") // "Import", "Export", "Re-export"
+  tradeValue             Float?   @map("trade_value") // Trade value in USD
+  tradeQuantity          Float?   @map("trade_quantity") // Trade quantity
+  tradeWeight            Float?   @map("trade_weight") // Trade weight in kg
+  
+  // Tariff information
+  tariffRate             Float?   @map("tariff_rate") // Tariff rate percentage
+  tariffType             String?  @map("tariff_type") // "MFN", "Preferential", "Applied"
+  
+  // Metadata
+  dataSource             String   @map("data_source") @default("wits-api")
+  lastUpdated            DateTime @map("last_updated")
+  collectedAt            DateTime @map("collected_at")
+  createdAt              DateTime @default(now()) @map("created_at")
+
+  // Index for efficient querying
+  @@index([reporterCountryCode, year])
+  @@index([partnerCountryCode, year])
+  @@index([productCode, year])
+  @@index([indicator, year])
+  @@index([flowType, year])
+  @@index([year, lastUpdated])
+  @@map("wits_data")
+}

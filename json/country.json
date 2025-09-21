@@ -1,0 +1,2412 @@
+[
+    {
+      "countryCode": "A01",
+      "iso3Code": "A01",
+      "name": "Selected Developing Countries for Switzerland"
+    },
+    {
+      "countryCode": "000",
+      "iso3Code": "000",
+      "name": "World"
+    },
+    {
+      "countryCode": "A02",
+      "iso3Code": "A02",
+      "name": "Caribbean Economic Recovery Act: USA 2007"
+    },
+    {
+      "countryCode": "A03",
+      "iso3Code": "A03",
+      "name": "Caribbean Economic Recovery Act: USA 2009"
+    },
+    {
+      "countryCode": "A04",
+      "iso3Code": "A04",
+      "name": "Preferential tariff for selected african countries"
+    },
+    {
+      "countryCode": "A05",
+      "iso3Code": "A05",
+      "name": "Norway tariff for lower income GSP countries"
+    },
+    {
+      "countryCode": "A07",
+      "iso3Code": "A07",
+      "name": "Preferential tariff for COMESA FTA"
+    },
+    {
+      "countryCode": "A08",
+      "iso3Code": "A08",
+      "name": "Preferential tariff for COMESA Non-FTA"
+    },
+    {
+      "countryCode": "A09",
+      "iso3Code": "A09",
+      "name": "(SAARC) Preferential for Sri Lanka and Pakistan"
+    },
+    {
+      "countryCode": "A10",
+      "iso3Code": "A10",
+      "name": "CAFTA-DR-USA:CRI, DOM, SLV, GTM, HND, USA"
+    },
+    {
+      "countryCode": "A11",
+      "iso3Code": "A11",
+      "name": "Preferential tariff for EU + EFTA"
+    },
+    {
+      "countryCode": "A12",
+      "iso3Code": "A12",
+      "name": "(SAARC) Preferential for Sri Lanka and India"
+    },
+    {
+      "countryCode": "A13",
+      "iso3Code": "A13",
+      "name": "(AANZFTA) Preferential for AUS and NZL"
+    },
+    {
+      "countryCode": "A14",
+      "iso3Code": "A14",
+      "name": "(COMESA) Preferential for Uganda and Eritrea"
+    },
+    {
+      "countryCode": "A15",
+      "iso3Code": "A15",
+      "name": "Egypt (GSTP) Countries"
+    },
+    {
+      "countryCode": "A16",
+      "iso3Code": "A16",
+      "name": "Egypt (GSTP) Selected LDCs Countries"
+    },
+    {
+      "countryCode": "A17",
+      "iso3Code": "A17",
+      "name": "LDC Beneficiaries in 2014"
+    },
+    {
+      "countryCode": "A18",
+      "iso3Code": "A18",
+      "name": "LDC Beneficiaries in 2014"
+    },
+    {
+      "countryCode": "A19",
+      "iso3Code": "A19",
+      "name": "Switzerland & Liechtenstein LDC beneficiary 2014"
+    },
+    {
+      "countryCode": "A20",
+      "iso3Code": "A20",
+      "name": "GSP for LDC Beneficiaries: Japan 2014"
+    },
+    {
+      "countryCode": "A21",
+      "iso3Code": "A21",
+      "name": "LDC Beneficiaries: Tajikistan 2014"
+    },
+    {
+      "countryCode": "A22",
+      "iso3Code": "A22",
+      "name": "GSP for LDC Beneficiaries: USA 2014"
+    },
+    {
+      "countryCode": "A23",
+      "iso3Code": "A23",
+      "name": "LDC Beneficiaries: China 2014"
+    },
+    {
+      "countryCode": "A24",
+      "iso3Code": "A24",
+      "name": "GSP for LDC Beneficiaries: Norway 2014"
+    },
+    {
+      "countryCode": "A25",
+      "iso3Code": "A25",
+      "name": "GSP for LDC Beneficiaries: Morocco 2014"
+    },
+    {
+      "countryCode": "A26",
+      "iso3Code": "A26",
+      "name": "GSP Beneficiaries: Canada 2014"
+    },
+    {
+      "countryCode": "A27",
+      "iso3Code": "A27",
+      "name": "GSP Beneficiaries: Japan 2014"
+    },
+    {
+      "countryCode": "A28",
+      "iso3Code": "A28",
+      "name": "GSP Beneficiaries:Liechtenstein & Switzerland 2014"
+    },
+    {
+      "countryCode": "A29",
+      "iso3Code": "A29",
+      "name": "GSP Beneficiaries: USA 2014"
+    },
+    {
+      "countryCode": "A30",
+      "iso3Code": "A30",
+      "name": "GSP Beneficiaries: Belarus & Kazakhstan 2014"
+    },
+    {
+      "countryCode": "A31",
+      "iso3Code": "A31",
+      "name": "GSP Beneficiaries: Russia 2014"
+    },
+    {
+      "countryCode": "A32",
+      "iso3Code": "A32",
+      "name": "GSP Beneficiaries: New Zealand 2014"
+    },
+    {
+      "countryCode": "A33",
+      "iso3Code": "A33",
+      "name": "GSP Beneficiaries: Norway 2014"
+    },
+    {
+      "countryCode": "A34",
+      "iso3Code": "A34",
+      "name": "GSP Beneficiaries: EU 2014"
+    },
+    {
+      "countryCode": "A35",
+      "iso3Code": "A35",
+      "name": "COMESA Free Trade Area in 2014"
+    },
+    {
+      "countryCode": "A36",
+      "iso3Code": "A36",
+      "name": "EU 28 members 2013"
+    },
+    {
+      "countryCode": "A37",
+      "iso3Code": "A37",
+      "name": "EU 28 + GUF,SMR"
+    },
+    {
+      "countryCode": "A38",
+      "iso3Code": "A38",
+      "name": "Pacific Islands Forum"
+    },
+    {
+      "countryCode": "A39",
+      "iso3Code": "A39",
+      "name": "The European Free Trade Association (EFTA)"
+    },
+    {
+      "countryCode": "A40",
+      "iso3Code": "A40",
+      "name": "AGOA beneficiaries: USA 2014"
+    },
+    {
+      "countryCode": "A41",
+      "iso3Code": "A41",
+      "name": "Caribbean Basin Economic Recovery Act: USA 2014"
+    },
+    {
+      "countryCode": "A42",
+      "iso3Code": "A42",
+      "name": "Caribbean Basin Trade Partnership Act: USA 2014"
+    },
+    {
+      "countryCode": "A43",
+      "iso3Code": "A43",
+      "name": "Switzerland and Liechtenstein"
+    },
+    {
+      "countryCode": "A44",
+      "iso3Code": "A44",
+      "name": "Costa Rica and Panama"
+    },
+    {
+      "countryCode": "A45",
+      "iso3Code": "A45",
+      "name": "Commonwealth of Independent States (CIS)"
+    },
+    {
+      "countryCode": "A46",
+      "iso3Code": "A46",
+      "name": "Bangladesh and of Laos"
+    },
+    {
+      "countryCode": "A47",
+      "iso3Code": "A47",
+      "name": "Global System of Trade Preferences (GSTP)"
+    },
+    {
+      "countryCode": "A48",
+      "iso3Code": "A48",
+      "name": "Global System of Trade Preferences (GSTP) LDCs"
+    },
+    {
+      "countryCode": "A49",
+      "iso3Code": "A49",
+      "name": "Preferential tariff for 4 selected LDCs"
+    },
+    {
+      "countryCode": 533,
+      "iso3Code": "ABW",
+      "name": "Aruba"
+    },
+    {
+      "countryCode": 4,
+      "iso3Code": "AFG",
+      "name": "Afghanistan"
+    },
+    {
+      "countryCode": 24,
+      "iso3Code": "AGO",
+      "name": "Angola"
+    },
+    {
+      "countryCode": 660,
+      "iso3Code": "AIA",
+      "name": "Anguila"
+    },
+    {
+      "countryCode": 8,
+      "iso3Code": "ALB",
+      "name": "Albania"
+    },
+    {
+      "countryCode": 20,
+      "iso3Code": "AND",
+      "name": "Andorra"
+    },
+    {
+      "countryCode": 530,
+      "iso3Code": "ANT",
+      "name": "Netherlands Antilles"
+    },
+    {
+      "countryCode": 784,
+      "iso3Code": "ARE",
+      "name": "United Arab Emirates"
+    },
+    {
+      "countryCode": 32,
+      "iso3Code": "ARG",
+      "name": "Argentina"
+    },
+    {
+      "countryCode": 51,
+      "iso3Code": "ARM",
+      "name": "Armenia"
+    },
+    {
+      "countryCode": 28,
+      "iso3Code": "ATG",
+      "name": "Antigua and Barbuda"
+    },
+    {
+      "countryCode": 36,
+      "iso3Code": "AUS",
+      "name": "Australia"
+    },
+    {
+      "countryCode": 40,
+      "iso3Code": "AUT",
+      "name": "Austria"
+    },
+    {
+      "countryCode": 31,
+      "iso3Code": "AZE",
+      "name": "Azerbaijan"
+    },
+    {
+      "countryCode": "B01",
+      "iso3Code": "B01",
+      "name": "Caribbean Basin Trade Partnership Act : 2007"
+    },
+    {
+      "countryCode": "B02",
+      "iso3Code": "B02",
+      "name": "Caribbean Basin Trade Partnership Act: 2009"
+    },
+    {
+      "countryCode": "B03",
+      "iso3Code": "B03",
+      "name": "China 2 Selected African LDCs (NER,SOM)"
+    },
+    {
+      "countryCode": "B04",
+      "iso3Code": "B04",
+      "name": "China Selected LDCs countries"
+    },
+    {
+      "countryCode": 108,
+      "iso3Code": "BDI",
+      "name": "Burundi"
+    },
+    {
+      "countryCode": 204,
+      "iso3Code": "BEN",
+      "name": "Benin"
+    },
+    {
+      "countryCode": 854,
+      "iso3Code": "BFA",
+      "name": "Burkina Faso"
+    },
+    {
+      "countryCode": 50,
+      "iso3Code": "BGD",
+      "name": "Bangladesh"
+    },
+    {
+      "countryCode": 100,
+      "iso3Code": "BGR",
+      "name": "Bulgaria"
+    },
+    {
+      "countryCode": 48,
+      "iso3Code": "BHR",
+      "name": "Bahrain"
+    },
+    {
+      "countryCode": 44,
+      "iso3Code": "BHS",
+      "name": "Bahamas, The"
+    },
+    {
+      "countryCode": 70,
+      "iso3Code": "BIH",
+      "name": "Bosnia and Herzegovina"
+    },
+    {
+      "countryCode": 112,
+      "iso3Code": "BLR",
+      "name": "Belarus"
+    },
+    {
+      "countryCode": 84,
+      "iso3Code": "BLZ",
+      "name": "Belize"
+    },
+    {
+      "countryCode": 60,
+      "iso3Code": "BMU",
+      "name": "Bermuda"
+    },
+    {
+      "countryCode": 68,
+      "iso3Code": "BOL",
+      "name": "Bolivia"
+    },
+    {
+      "countryCode": 76,
+      "iso3Code": "BRA",
+      "name": "Brazil"
+    },
+    {
+      "countryCode": 52,
+      "iso3Code": "BRB",
+      "name": "Barbados"
+    },
+    {
+      "countryCode": 96,
+      "iso3Code": "BRN",
+      "name": "Brunei"
+    },
+    {
+      "countryCode": 64,
+      "iso3Code": "BTN",
+      "name": "Bhutan"
+    },
+    {
+      "countryCode": 72,
+      "iso3Code": "BWA",
+      "name": "Botswana"
+    },
+    {
+      "countryCode": "C01",
+      "iso3Code": "C01",
+      "name": "Andean Trade Preference Act 2009"
+    },
+    {
+      "countryCode": "C02",
+      "iso3Code": "C02",
+      "name": "ASEAN-Australia-New Zealand Free Trade Area"
+    },
+    {
+      "countryCode": "C03",
+      "iso3Code": "C03",
+      "name": "Hong Kong, Korea Rep., Taiwan"
+    },
+    {
+      "countryCode": "C04",
+      "iso3Code": "C04",
+      "name": "Andean Trade Preference Act 2010"
+    },
+    {
+      "countryCode": 140,
+      "iso3Code": "CAF",
+      "name": "Central African Republic"
+    },
+    {
+      "countryCode": 124,
+      "iso3Code": "CAN",
+      "name": "Canada"
+    },
+    {
+      "countryCode": 756,
+      "iso3Code": "CHE",
+      "name": "Switzerland"
+    },
+    {
+      "countryCode": 152,
+      "iso3Code": "CHL",
+      "name": "Chile"
+    },
+    {
+      "countryCode": 156,
+      "iso3Code": "CHN",
+      "name": "China"
+    },
+    {
+      "countryCode": 384,
+      "iso3Code": "CIV",
+      "name": "Cote d'Ivoire"
+    },
+    {
+      "countryCode": 120,
+      "iso3Code": "CMR",
+      "name": "Cameroon"
+    },
+    {
+      "countryCode": 178,
+      "iso3Code": "COG",
+      "name": "Congo, Rep."
+    },
+    {
+      "countryCode": 184,
+      "iso3Code": "COK",
+      "name": "Cook Islands"
+    },
+    {
+      "countryCode": 170,
+      "iso3Code": "COL",
+      "name": "Colombia"
+    },
+    {
+      "countryCode": 174,
+      "iso3Code": "COM",
+      "name": "Comoros"
+    },
+    {
+      "countryCode": 132,
+      "iso3Code": "CPV",
+      "name": "Cape Verde"
+    },
+    {
+      "countryCode": 188,
+      "iso3Code": "CRI",
+      "name": "Costa Rica"
+    },
+    {
+      "countryCode": 200,
+      "iso3Code": "CSK",
+      "name": "Czechoslovakia"
+    },
+    {
+      "countryCode": 192,
+      "iso3Code": "CUB",
+      "name": "Cuba"
+    },
+    {
+      "countryCode": 196,
+      "iso3Code": "CYP",
+      "name": "Cyprus"
+    },
+    {
+      "countryCode": 203,
+      "iso3Code": "CZE",
+      "name": "Czech Republic"
+    },
+    {
+      "countryCode": 262,
+      "iso3Code": "DJI",
+      "name": "Djibouti"
+    },
+    {
+      "countryCode": 212,
+      "iso3Code": "DMA",
+      "name": "Dominica"
+    },
+    {
+      "countryCode": 214,
+      "iso3Code": "DOM",
+      "name": "Dominican Republic"
+    },
+    {
+      "countryCode": 12,
+      "iso3Code": "DZA",
+      "name": "Algeria"
+    },
+    {
+      "countryCode": 218,
+      "iso3Code": "ECU",
+      "name": "Ecuador"
+    },
+    {
+      "countryCode": 818,
+      "iso3Code": "EGY",
+      "name": "Egypt, Arab Rep."
+    },
+    {
+      "countryCode": 232,
+      "iso3Code": "ERI",
+      "name": "Eritrea"
+    },
+    {
+      "countryCode": 233,
+      "iso3Code": "EST",
+      "name": "Estonia"
+    },
+    {
+      "countryCode": 231,
+      "iso3Code": "ETH",
+      "name": "Ethiopia(excludes Eritrea)"
+    },
+    {
+      "countryCode": 918,
+      "iso3Code": "EUN",
+      "name": "European Union"
+    },
+    {
+      "countryCode": 246,
+      "iso3Code": "FIN",
+      "name": "Finland"
+    },
+    {
+      "countryCode": 242,
+      "iso3Code": "FJI",
+      "name": "Fiji"
+    },
+    {
+      "countryCode": 234,
+      "iso3Code": "FRO",
+      "name": "Faeroe Islands"
+    },
+    {
+      "countryCode": "G10",
+      "iso3Code": "G10",
+      "name": "GSP Beneficiaries: Canada 1994"
+    },
+    {
+      "countryCode": "G11",
+      "iso3Code": "G11",
+      "name": "GSP Beneficiaries: Canada 1995"
+    },
+    {
+      "countryCode": "G12",
+      "iso3Code": "G12",
+      "name": "GSP Beneficiaries: Canada 1996"
+    },
+    {
+      "countryCode": "G13",
+      "iso3Code": "G13",
+      "name": "GSP Beneficiaries: Canada 1997"
+    },
+    {
+      "countryCode": "G14",
+      "iso3Code": "G14",
+      "name": "GSP Beneficiaries: Canada 1998"
+    },
+    {
+      "countryCode": "G15",
+      "iso3Code": "G15",
+      "name": "GSP Beneficiaries: Canada 1999"
+    },
+    {
+      "countryCode": "G16",
+      "iso3Code": "G16",
+      "name": "GSP Beneficiaries: Canada 2000"
+    },
+    {
+      "countryCode": "G17",
+      "iso3Code": "G17",
+      "name": "GSP beneficiaries:Canada 2004"
+    },
+    {
+      "countryCode": "G18",
+      "iso3Code": "G18",
+      "name": "GSP Beneficiaries: Canada 2005"
+    },
+    {
+      "countryCode": "G19",
+      "iso3Code": "G19",
+      "name": "GSP Beneficiaries: Canada 2008"
+    },
+    {
+      "countryCode": "G20",
+      "iso3Code": "G20",
+      "name": "GSP Beneficiaries: EU 1994"
+    },
+    {
+      "countryCode": "G21",
+      "iso3Code": "G21",
+      "name": "GSP Beneficiaries: EU 1995"
+    },
+    {
+      "countryCode": "G22",
+      "iso3Code": "G22",
+      "name": "GSP Beneficiaries: EU 1996"
+    },
+    {
+      "countryCode": "G23",
+      "iso3Code": "G23",
+      "name": "GSP Beneficiaries: EU 1997"
+    },
+    {
+      "countryCode": "G24",
+      "iso3Code": "G24",
+      "name": "GSP Beneficiaries: EU 1998"
+    },
+    {
+      "countryCode": "G25",
+      "iso3Code": "G25",
+      "name": "GSP Beneficiaries: EU 1999"
+    },
+    {
+      "countryCode": "G26",
+      "iso3Code": "G26",
+      "name": "GSP Beneficiaries: EU 2000"
+    },
+    {
+      "countryCode": "G27",
+      "iso3Code": "G27",
+      "name": "GSP Beneficiaries: EU 2004"
+    },
+    {
+      "countryCode": "G30",
+      "iso3Code": "G30",
+      "name": "GSP Beneficiaries: Japan 1994"
+    },
+    {
+      "countryCode": "G31",
+      "iso3Code": "G31",
+      "name": "GSP Beneficiaries: Japan 1995"
+    },
+    {
+      "countryCode": "G32",
+      "iso3Code": "G32",
+      "name": "GSP Beneficiaries: Japan 1996"
+    },
+    {
+      "countryCode": "G33",
+      "iso3Code": "G33",
+      "name": "GSP Beneficiaries: Japan 1997"
+    },
+    {
+      "countryCode": "G34",
+      "iso3Code": "G34",
+      "name": "GSP Beneficiaries: Japan 1998"
+    },
+    {
+      "countryCode": "G35",
+      "iso3Code": "G35",
+      "name": "GSP Beneficiaries: Japan 1999"
+    },
+    {
+      "countryCode": "G36",
+      "iso3Code": "G36",
+      "name": "GSP Beneficiaries: Japan 2000"
+    },
+    {
+      "countryCode": "G37",
+      "iso3Code": "G37",
+      "name": "GSP Beneficiaries: Japan 2004-2005"
+    },
+    {
+      "countryCode": "G38",
+      "iso3Code": "G38",
+      "name": "GSP Beneficiaries: Japan 2005"
+    },
+    {
+      "countryCode": "G39",
+      "iso3Code": "G39",
+      "name": "GSP Beneficiaries: Japan 2006"
+    },
+    {
+      "countryCode": "G40",
+      "iso3Code": "G40",
+      "name": "GSP Beneficiaries: USA 1994"
+    },
+    {
+      "countryCode": "G41",
+      "iso3Code": "G41",
+      "name": "GSP Beneficiaries: USA 1995"
+    },
+    {
+      "countryCode": "G42",
+      "iso3Code": "G42",
+      "name": "GSP Beneficiaries: USA 1996"
+    },
+    {
+      "countryCode": "G43",
+      "iso3Code": "G43",
+      "name": "GSP Beneficiaries: USA 1997"
+    },
+    {
+      "countryCode": "G44",
+      "iso3Code": "G44",
+      "name": "GSP Beneficiaries: USA 1998"
+    },
+    {
+      "countryCode": "G45",
+      "iso3Code": "G45",
+      "name": "GSP Beneficiaries: USA 1999"
+    },
+    {
+      "countryCode": "G46",
+      "iso3Code": "G46",
+      "name": "GSP Beneficiaries: USA 2000"
+    },
+    {
+      "countryCode": "G47",
+      "iso3Code": "G47",
+      "name": "GSP Beneficiaries: USA 2002"
+    },
+    {
+      "countryCode": "G48",
+      "iso3Code": "G48",
+      "name": "GSP Beneficiaries: USA 2003"
+    },
+    {
+      "countryCode": "G49",
+      "iso3Code": "G49",
+      "name": "GSP Beneficiaries: USA 2004"
+    },
+    {
+      "countryCode": "G50",
+      "iso3Code": "G50",
+      "name": "GSP Beneficiaries: USA 2005"
+    },
+    {
+      "countryCode": "G51",
+      "iso3Code": "G51",
+      "name": "GSP Beneficiaries: Australia 1996"
+    },
+    {
+      "countryCode": "G52",
+      "iso3Code": "G52",
+      "name": "GSP Beneficiaries: Hungary 1996"
+    },
+    {
+      "countryCode": "G53",
+      "iso3Code": "G53",
+      "name": "GSP Beneficiaries: New Zealand 1996"
+    },
+    {
+      "countryCode": "G54",
+      "iso3Code": "G54",
+      "name": "GSP Beneficiaries: Norway 1996"
+    },
+    {
+      "countryCode": "G57",
+      "iso3Code": "G57",
+      "name": "GSP Beneficiaries: Poland 1994"
+    },
+    {
+      "countryCode": "G58",
+      "iso3Code": "G58",
+      "name": "GSP Beneficiaries: Poland 1995"
+    },
+    {
+      "countryCode": "G59",
+      "iso3Code": "G59",
+      "name": "GSP Beneficiaries: Poland 1996"
+    },
+    {
+      "countryCode": "G60",
+      "iso3Code": "G60",
+      "name": "GSP Beneficiaries: Russia 1996"
+    },
+    {
+      "countryCode": "G61",
+      "iso3Code": "G61",
+      "name": "GSP Beneficiaries: Switzerland 1996"
+    },
+    {
+      "countryCode": "G62",
+      "iso3Code": "G62",
+      "name": "GSP Beneficiaries: Switzerland 1997"
+    },
+    {
+      "countryCode": "G63",
+      "iso3Code": "G63",
+      "name": "GSP Beneficiaries: New Zealand 2005"
+    },
+    {
+      "countryCode": "G64",
+      "iso3Code": "G64",
+      "name": "GSP Beneficiaries: New Zealand 2006"
+    },
+    {
+      "countryCode": "G65",
+      "iso3Code": "G65",
+      "name": "GSP1: Australia 2006 (Code 'DCS')"
+    },
+    {
+      "countryCode": "G70",
+      "iso3Code": "G70",
+      "name": "GSP Beneficiaries: Japan 2007"
+    },
+    {
+      "countryCode": "G80",
+      "iso3Code": "G80",
+      "name": "GSP Beneficiaries: USA 2006"
+    },
+    {
+      "countryCode": "G81",
+      "iso3Code": "G81",
+      "name": "GSP Beneficiaries: USA 2007"
+    },
+    {
+      "countryCode": "G82",
+      "iso3Code": "G82",
+      "name": "GSP Beneficiaries: USA 2009"
+    },
+    {
+      "countryCode": "G83",
+      "iso3Code": "G83",
+      "name": "GSP Beneficiaries: USA 2010"
+    },
+    {
+      "countryCode": 266,
+      "iso3Code": "GAB",
+      "name": "Gabon"
+    },
+    {
+      "countryCode": 274,
+      "iso3Code": "GAZ",
+      "name": "Gaza Strip"
+    },
+    {
+      "countryCode": 826,
+      "iso3Code": "GBR",
+      "name": "United Kingdom"
+    },
+    {
+      "countryCode": 268,
+      "iso3Code": "GEO",
+      "name": "Georgia"
+    },
+    {
+      "countryCode": 288,
+      "iso3Code": "GHA",
+      "name": "Ghana"
+    },
+    {
+      "countryCode": 324,
+      "iso3Code": "GIN",
+      "name": "Guinea"
+    },
+    {
+      "countryCode": 270,
+      "iso3Code": "GMB",
+      "name": "Gambia, The"
+    },
+    {
+      "countryCode": 624,
+      "iso3Code": "GNB",
+      "name": "Guinea-Bissau"
+    },
+    {
+      "countryCode": 226,
+      "iso3Code": "GNQ",
+      "name": "Equatorial Guinea"
+    },
+    {
+      "countryCode": 308,
+      "iso3Code": "GRD",
+      "name": "Grenada"
+    },
+    {
+      "countryCode": 304,
+      "iso3Code": "GRL",
+      "name": "Greenland"
+    },
+    {
+      "countryCode": 320,
+      "iso3Code": "GTM",
+      "name": "Guatemala"
+    },
+    {
+      "countryCode": 254,
+      "iso3Code": "GUF",
+      "name": "French Guiana"
+    },
+    {
+      "countryCode": 328,
+      "iso3Code": "GUY",
+      "name": "Guyana"
+    },
+    {
+      "countryCode": "H01",
+      "iso3Code": "H01",
+      "name": "European Community 12 (-1994)"
+    },
+    {
+      "countryCode": "H02",
+      "iso3Code": "H02",
+      "name": "EFTA 6 (-1994)"
+    },
+    {
+      "countryCode": 344,
+      "iso3Code": "HKG",
+      "name": "Hong Kong, China"
+    },
+    {
+      "countryCode": 340,
+      "iso3Code": "HND",
+      "name": "Honduras"
+    },
+    {
+      "countryCode": 191,
+      "iso3Code": "HRV",
+      "name": "Croatia"
+    },
+    {
+      "countryCode": 332,
+      "iso3Code": "HTI",
+      "name": "Haiti"
+    },
+    {
+      "countryCode": 348,
+      "iso3Code": "HUN",
+      "name": "Hungary"
+    },
+    {
+      "countryCode": 360,
+      "iso3Code": "IDN",
+      "name": "Indonesia"
+    },
+    {
+      "countryCode": 356,
+      "iso3Code": "IND",
+      "name": "India"
+    },
+    {
+      "countryCode": 364,
+      "iso3Code": "IRN",
+      "name": "Iran, Islamic Rep."
+    },
+    {
+      "countryCode": 368,
+      "iso3Code": "IRQ",
+      "name": "Iraq"
+    },
+    {
+      "countryCode": 352,
+      "iso3Code": "ISL",
+      "name": "Iceland"
+    },
+    {
+      "countryCode": 376,
+      "iso3Code": "ISR",
+      "name": "Israel"
+    },
+    {
+      "countryCode": "J72",
+      "iso3Code": "J72",
+      "name": "Preferential tariff for CARICOM MDC countries"
+    },
+    {
+      "countryCode": 388,
+      "iso3Code": "JAM",
+      "name": "Jamaica"
+    },
+    {
+      "countryCode": 400,
+      "iso3Code": "JOR",
+      "name": "Jordan"
+    },
+    {
+      "countryCode": 392,
+      "iso3Code": "JPN",
+      "name": "Japan"
+    },
+    {
+      "countryCode": "K31",
+      "iso3Code": "K31",
+      "name": "Preferential tariff for PICTA countries"
+    },
+    {
+      "countryCode": "K51",
+      "iso3Code": "K51",
+      "name": "Customs Union (Russia-Belarus-Kazakhstan)"
+    },
+    {
+      "countryCode": 398,
+      "iso3Code": "KAZ",
+      "name": "Kazakhstan"
+    },
+    {
+      "countryCode": 404,
+      "iso3Code": "KEN",
+      "name": "Kenya"
+    },
+    {
+      "countryCode": 417,
+      "iso3Code": "KGZ",
+      "name": "Kyrgyz Republic"
+    },
+    {
+      "countryCode": 116,
+      "iso3Code": "KHM",
+      "name": "Cambodia"
+    },
+    {
+      "countryCode": 659,
+      "iso3Code": "KNA",
+      "name": "St. Kitts and Nevis"
+    },
+    {
+      "countryCode": 410,
+      "iso3Code": "KOR",
+      "name": "Korea, Rep."
+    },
+    {
+      "countryCode": 414,
+      "iso3Code": "KWT",
+      "name": "Kuwait"
+    },
+    {
+      "countryCode": "L10",
+      "iso3Code": "L10",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Canada 1"
+    },
+    {
+      "countryCode": "L11",
+      "iso3Code": "L11",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Canada 1"
+    },
+    {
+      "countryCode": "L14",
+      "iso3Code": "L14",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Canada 1"
+    },
+    {
+      "countryCode": "L15",
+      "iso3Code": "L15",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Canada 1"
+    },
+    {
+      "countryCode": "L16",
+      "iso3Code": "L16",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Canada 2"
+    },
+    {
+      "countryCode": "L17",
+      "iso3Code": "L17",
+      "name": "GSP for LDC Beneficiaries: Canada 2001"
+    },
+    {
+      "countryCode": "L19",
+      "iso3Code": "L19",
+      "name": "GSP for LDC Beneficiaries: Canada 2008"
+    },
+    {
+      "countryCode": "L20",
+      "iso3Code": "L20",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 1994"
+    },
+    {
+      "countryCode": "L21",
+      "iso3Code": "L21",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 1995"
+    },
+    {
+      "countryCode": "L22",
+      "iso3Code": "L22",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 1996"
+    },
+    {
+      "countryCode": "L23",
+      "iso3Code": "L23",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 1997"
+    },
+    {
+      "countryCode": "L24",
+      "iso3Code": "L24",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 1998"
+    },
+    {
+      "countryCode": "L25",
+      "iso3Code": "L25",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 1999"
+    },
+    {
+      "countryCode": "L26",
+      "iso3Code": "L26",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 2000"
+    },
+    {
+      "countryCode": "L27",
+      "iso3Code": "L27",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: EU 2001"
+    },
+    {
+      "countryCode": "L28",
+      "iso3Code": "L28",
+      "name": "GSP LDC Beneficiaries: Beneficiaries: EU 2004"
+    },
+    {
+      "countryCode": "L30",
+      "iso3Code": "L30",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Japan 19"
+    },
+    {
+      "countryCode": "L31",
+      "iso3Code": "L31",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Japan 19"
+    },
+    {
+      "countryCode": "L32",
+      "iso3Code": "L32",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Japan 19"
+    },
+    {
+      "countryCode": "L33",
+      "iso3Code": "L33",
+      "name": "GSP for LDC Beneficiaries: Beneficiaries: Japan 19"
+    },
+    {
+      "countryCode": "L34",
+      "iso3Code": "L34",
+      "name": "GSP for LDC Beneficiaries: Japan 1998"
+    },
+    {
+      "countryCode": "L35",
+      "iso3Code": "L35",
+      "name": "GSP for LDC Beneficiaries: Japan 1999"
+    },
+    {
+      "countryCode": "L36",
+      "iso3Code": "L36",
+      "name": "GSP for LDC Beneficiaries: Japan 2000"
+    },
+    {
+      "countryCode": "L37",
+      "iso3Code": "L37",
+      "name": "GSP for LDC Beneficiaries: Japan 2004-2005"
+    },
+    {
+      "countryCode": "L38",
+      "iso3Code": "L38",
+      "name": "LDC Beneficiaries"
+    },
+    {
+      "countryCode": "L39",
+      "iso3Code": "L39",
+      "name": "GSP for LDC Beneficiaries: Japan 2007"
+    },
+    {
+      "countryCode": "L43",
+      "iso3Code": "L43",
+      "name": "GSP for LDC Beneficiaries: USA 1997"
+    },
+    {
+      "countryCode": "L44",
+      "iso3Code": "L44",
+      "name": "GSP for LDC Beneficiaries: USA 1998"
+    },
+    {
+      "countryCode": "L45",
+      "iso3Code": "L45",
+      "name": "GSP for LDC Beneficiaries: USA 1999"
+    },
+    {
+      "countryCode": "L46",
+      "iso3Code": "L46",
+      "name": "GSP for LDC Beneficiaries: USA 2000"
+    },
+    {
+      "countryCode": "L47",
+      "iso3Code": "L47",
+      "name": "GSP for LDC Beneficiaries: USA 2002"
+    },
+    {
+      "countryCode": "L48",
+      "iso3Code": "L48",
+      "name": "GSP for LDC Beneficiaries: USA 2003"
+    },
+    {
+      "countryCode": "L50",
+      "iso3Code": "L50",
+      "name": "LDC 51 Countries"
+    },
+    {
+      "countryCode": "L51",
+      "iso3Code": "L51",
+      "name": "GSP for LDC Beneficiaries: Australia 1996"
+    },
+    {
+      "countryCode": "L52",
+      "iso3Code": "L52",
+      "name": "GSP for LDC Beneficiaries: Hungary 1996"
+    },
+    {
+      "countryCode": "L53",
+      "iso3Code": "L53",
+      "name": "GSP for LDC Beneficiaries: New Zealand 1996"
+    },
+    {
+      "countryCode": "L54",
+      "iso3Code": "L54",
+      "name": "GSP for LDC Beneficiaries: Norway 1996"
+    },
+    {
+      "countryCode": "L56",
+      "iso3Code": "L56",
+      "name": "GSP for LDC Beneficiaries: Norway 1998"
+    },
+    {
+      "countryCode": "L57",
+      "iso3Code": "L57",
+      "name": "GSP for LDC Beneficiaries: Poland 1994"
+    },
+    {
+      "countryCode": "L58",
+      "iso3Code": "L58",
+      "name": "GSP for LDC Beneficiaries: Poland 1995"
+    },
+    {
+      "countryCode": "L59",
+      "iso3Code": "L59",
+      "name": "GSP for LDC Beneficiaries: Poland 1996"
+    },
+    {
+      "countryCode": "L60",
+      "iso3Code": "L60",
+      "name": "GSP for LDC Beneficiaries: Russia 1996"
+    },
+    {
+      "countryCode": "L61",
+      "iso3Code": "L61",
+      "name": "GSP for LDC Beneficiaries: Switzerland 1995"
+    },
+    {
+      "countryCode": "L62",
+      "iso3Code": "L62",
+      "name": "GSP for LDC Beneficiaries: Switzerland 1996"
+    },
+    {
+      "countryCode": "L63",
+      "iso3Code": "L63",
+      "name": "GSP for LDC Beneficiaries: Switzerland 1997"
+    },
+    {
+      "countryCode": "L64",
+      "iso3Code": "L64",
+      "name": "LDC Beneficiaries:Turkey 1999"
+    },
+    {
+      "countryCode": "L69",
+      "iso3Code": "L69",
+      "name": "Preferential tariff for African LDC countries"
+    },
+    {
+      "countryCode": "L70",
+      "iso3Code": "L70",
+      "name": "GSP2: Australia 2006 (Code 'DC')"
+    },
+    {
+      "countryCode": "L71",
+      "iso3Code": "L71",
+      "name": "GSP for LDC: Australia 2006 (Code 'LDC')"
+    },
+    {
+      "countryCode": "L72",
+      "iso3Code": "L72",
+      "name": "Switzerland LDC GSP beneficiary countries in 2009"
+    },
+    {
+      "countryCode": "L77",
+      "iso3Code": "L77",
+      "name": "LDC 51 Countries"
+    },
+    {
+      "countryCode": "L79",
+      "iso3Code": "L79",
+      "name": "Preferential duty for 27 African LDCs:China 2008"
+    },
+    {
+      "countryCode": "L80",
+      "iso3Code": "L80",
+      "name": "Pref for 5 Asian and Pacific LDCs: China 2008"
+    },
+    {
+      "countryCode": "L81",
+      "iso3Code": "L81",
+      "name": "Preferential duty for 3 African LDCs:China 2008"
+    },
+    {
+      "countryCode": "L82",
+      "iso3Code": "L82",
+      "name": "Special Preferential duty for 31 African Countries"
+    },
+    {
+      "countryCode": "L83",
+      "iso3Code": "L83",
+      "name": "Special Preferential for 6 Asia Pacific Countries"
+    },
+    {
+      "countryCode": "L85",
+      "iso3Code": "L85",
+      "name": "Preferential tariff for EPA countries"
+    },
+    {
+      "countryCode": "L87",
+      "iso3Code": "L87",
+      "name": "AGOA eligible for certain textiles and apparel"
+    },
+    {
+      "countryCode": "L90",
+      "iso3Code": "L90",
+      "name": "LDC Beneficiaries in 2009"
+    },
+    {
+      "countryCode": "L91",
+      "iso3Code": "L91",
+      "name": "GSP for LDC Beneficiaries: USA 2010"
+    },
+    {
+      "countryCode": 418,
+      "iso3Code": "LAO",
+      "name": "Lao PDR"
+    },
+    {
+      "countryCode": 422,
+      "iso3Code": "LBN",
+      "name": "Lebanon"
+    },
+    {
+      "countryCode": 430,
+      "iso3Code": "LBR",
+      "name": "Liberia"
+    },
+    {
+      "countryCode": 434,
+      "iso3Code": "LBY",
+      "name": "Libya"
+    },
+    {
+      "countryCode": 662,
+      "iso3Code": "LCA",
+      "name": "St. Lucia"
+    },
+    {
+      "countryCode": 438,
+      "iso3Code": "LIE",
+      "name": "Liechtenstein"
+    },
+    {
+      "countryCode": 144,
+      "iso3Code": "LKA",
+      "name": "Sri Lanka"
+    },
+    {
+      "countryCode": 426,
+      "iso3Code": "LSO",
+      "name": "Lesotho"
+    },
+    {
+      "countryCode": 440,
+      "iso3Code": "LTU",
+      "name": "Lithuania"
+    },
+    {
+      "countryCode": 428,
+      "iso3Code": "LVA",
+      "name": "Latvia"
+    },
+    {
+      "countryCode": "M01",
+      "iso3Code": "M01",
+      "name": "Preferential tariff for selected GSTP countries"
+    },
+    {
+      "countryCode": "M02",
+      "iso3Code": "M02",
+      "name": "EU 27 members"
+    },
+    {
+      "countryCode": "M03",
+      "iso3Code": "M03",
+      "name": "Asia-Pacific Trade Agreement (APTA)"
+    },
+    {
+      "countryCode": "M04",
+      "iso3Code": "M04",
+      "name": "SIECA member states"
+    },
+    {
+      "countryCode": "M05",
+      "iso3Code": "M05",
+      "name": "COMESA Free Trade Area in 2007"
+    },
+    {
+      "countryCode": "M06",
+      "iso3Code": "M06",
+      "name": "Countries members of the Indian Ocean Commission ("
+    },
+    {
+      "countryCode": "M07",
+      "iso3Code": "M07",
+      "name": "COMESA countries not members of the FTA in 2007"
+    },
+    {
+      "countryCode": "M08",
+      "iso3Code": "M08",
+      "name": "AGADIR countries"
+    },
+    {
+      "countryCode": "M10",
+      "iso3Code": "M10",
+      "name": "Switzerland LDC GSP beneficiary countries in 2008"
+    },
+    {
+      "countryCode": "M11",
+      "iso3Code": "M11",
+      "name": "Switzerland GSP beneficiary countries in 2008"
+    },
+    {
+      "countryCode": "M12",
+      "iso3Code": "M12",
+      "name": "COMESA Free Trade Area 2008"
+    },
+    {
+      "countryCode": "M13",
+      "iso3Code": "M13",
+      "name": "EU countries (32 territories):Switzerland 2009"
+    },
+    {
+      "countryCode": "M14",
+      "iso3Code": "M14",
+      "name": "Switzerland GSP beneficiary countries in 2009"
+    },
+    {
+      "countryCode": "M15",
+      "iso3Code": "M15",
+      "name": "Preferential tariff for APTA(LDC)countries"
+    },
+    {
+      "countryCode": "M16",
+      "iso3Code": "M16",
+      "name": "COMESA countries not members of the FTA in 2009"
+    },
+    {
+      "countryCode": 446,
+      "iso3Code": "MAC",
+      "name": "Macao"
+    },
+    {
+      "countryCode": 504,
+      "iso3Code": "MAR",
+      "name": "Morocco"
+    },
+    {
+      "countryCode": 498,
+      "iso3Code": "MDA",
+      "name": "Moldova"
+    },
+    {
+      "countryCode": 450,
+      "iso3Code": "MDG",
+      "name": "Madagascar"
+    },
+    {
+      "countryCode": 462,
+      "iso3Code": "MDV",
+      "name": "Maldives"
+    },
+    {
+      "countryCode": 484,
+      "iso3Code": "MEX",
+      "name": "Mexico"
+    },
+    {
+      "countryCode": 807,
+      "iso3Code": "MKD",
+      "name": "Macedonia, FYR"
+    },
+    {
+      "countryCode": 466,
+      "iso3Code": "MLI",
+      "name": "Mali"
+    },
+    {
+      "countryCode": 470,
+      "iso3Code": "MLT",
+      "name": "Malta"
+    },
+    {
+      "countryCode": 104,
+      "iso3Code": "MMR",
+      "name": "Myanmar"
+    },
+    {
+      "countryCode": 496,
+      "iso3Code": "MNG",
+      "name": "Mongolia"
+    },
+    {
+      "countryCode": 499,
+      "iso3Code": "MNT",
+      "name": "Montenegro"
+    },
+    {
+      "countryCode": 508,
+      "iso3Code": "MOZ",
+      "name": "Mozambique"
+    },
+    {
+      "countryCode": 478,
+      "iso3Code": "MRT",
+      "name": "Mauritania"
+    },
+    {
+      "countryCode": 500,
+      "iso3Code": "MSR",
+      "name": "Montserrat"
+    },
+    {
+      "countryCode": 480,
+      "iso3Code": "MUS",
+      "name": "Mauritius"
+    },
+    {
+      "countryCode": 454,
+      "iso3Code": "MWI",
+      "name": "Malawi"
+    },
+    {
+      "countryCode": 458,
+      "iso3Code": "MYS",
+      "name": "Malaysia"
+    },
+    {
+      "countryCode": 175,
+      "iso3Code": "MYT",
+      "name": "Mayotte"
+    },
+    {
+      "countryCode": "N01",
+      "iso3Code": "N01",
+      "name": "Developing Countries"
+    },
+    {
+      "countryCode": "N04",
+      "iso3Code": "N04",
+      "name": "European Union"
+    },
+    {
+      "countryCode": "N05",
+      "iso3Code": "N05",
+      "name": "European Free Trade Association"
+    },
+    {
+      "countryCode": "N08",
+      "iso3Code": "N08",
+      "name": "ACP (Africa, Caribbean and Pacific)"
+    },
+    {
+      "countryCode": "N09",
+      "iso3Code": "N09",
+      "name": "Least Developed Countries"
+    },
+    {
+      "countryCode": "N12",
+      "iso3Code": "N12",
+      "name": "Maghreb Countries"
+    },
+    {
+      "countryCode": "N13",
+      "iso3Code": "N13",
+      "name": "UDEAC"
+    },
+    {
+      "countryCode": "N14",
+      "iso3Code": "N14",
+      "name": "ECOWAS"
+    },
+    {
+      "countryCode": "N16",
+      "iso3Code": "N16",
+      "name": "COMESA"
+    },
+    {
+      "countryCode": "N19",
+      "iso3Code": "N19",
+      "name": "Bosnia, Croatia and Macedonia"
+    },
+    {
+      "countryCode": "N20",
+      "iso3Code": "N20",
+      "name": "TAG"
+    },
+    {
+      "countryCode": "N22",
+      "iso3Code": "N22",
+      "name": "AndeanGroup and Central American Common Market"
+    },
+    {
+      "countryCode": "N23",
+      "iso3Code": "N23",
+      "name": "COMESA"
+    },
+    {
+      "countryCode": "N24",
+      "iso3Code": "N24",
+      "name": "East African Community"
+    },
+    {
+      "countryCode": "N25",
+      "iso3Code": "N25",
+      "name": "COMESA Free Trade Area in 2003"
+    },
+    {
+      "countryCode": "N26",
+      "iso3Code": "N26",
+      "name": "SACU (Southern African Customs Union)"
+    },
+    {
+      "countryCode": "N27",
+      "iso3Code": "N27",
+      "name": "COMESA Free Trade Area 2005"
+    },
+    {
+      "countryCode": "N28",
+      "iso3Code": "N28",
+      "name": "COMESA Free Trade Area 2006"
+    },
+    {
+      "countryCode": "N29",
+      "iso3Code": "N29",
+      "name": "Peru and Panama"
+    },
+    {
+      "countryCode": "N32",
+      "iso3Code": "N32",
+      "name": "LAIA (ALADI)"
+    },
+    {
+      "countryCode": "N33",
+      "iso3Code": "N33",
+      "name": "Andean Pact countries"
+    },
+    {
+      "countryCode": "N34",
+      "iso3Code": "N34",
+      "name": "C. American Common Market"
+    },
+    {
+      "countryCode": "N35",
+      "iso3Code": "N35",
+      "name": "Caribbean Community"
+    },
+    {
+      "countryCode": "N37",
+      "iso3Code": "N37",
+      "name": "MERCOSUR"
+    },
+    {
+      "countryCode": "N39",
+      "iso3Code": "N39",
+      "name": "African Growth and Opportunity Act (AGOA) Preferen"
+    },
+    {
+      "countryCode": "N44",
+      "iso3Code": "N44",
+      "name": "ASEAN"
+    },
+    {
+      "countryCode": "N45",
+      "iso3Code": "N45",
+      "name": "Bangkok Agreement"
+    },
+    {
+      "countryCode": "N47",
+      "iso3Code": "N47",
+      "name": "SAARC"
+    },
+    {
+      "countryCode": "N48",
+      "iso3Code": "N48",
+      "name": "Bhutan, Maldives, Nepal"
+    },
+    {
+      "countryCode": "N49",
+      "iso3Code": "N49",
+      "name": "AGOA beneficiaries: USA 2002"
+    },
+    {
+      "countryCode": "N51",
+      "iso3Code": "N51",
+      "name": "Caribbean Basin Trade Partnership Act : 2002"
+    },
+    {
+      "countryCode": "N52",
+      "iso3Code": "N52",
+      "name": "ASEAN"
+    },
+    {
+      "countryCode": "N54",
+      "iso3Code": "N54",
+      "name": "AGOA beneficiaries: USA 2004"
+    },
+    {
+      "countryCode": "N55",
+      "iso3Code": "N55",
+      "name": "EU beneficiaries:Switzerland 2004"
+    },
+    {
+      "countryCode": "N56",
+      "iso3Code": "N56",
+      "name": "EFTA beneficiaries:Switzerland 2004"
+    },
+    {
+      "countryCode": "N57",
+      "iso3Code": "N57",
+      "name": "GSP Beneficiaries: Switzerland 2004"
+    },
+    {
+      "countryCode": "N58",
+      "iso3Code": "N58",
+      "name": "SADC"
+    },
+    {
+      "countryCode": "N59",
+      "iso3Code": "N59",
+      "name": "CEMAC Member States"
+    },
+    {
+      "countryCode": "N60",
+      "iso3Code": "N60",
+      "name": "AGOA beneficiaries: USA 2005"
+    },
+    {
+      "countryCode": "N61",
+      "iso3Code": "N61",
+      "name": "Gulf Cooperation Council (GCC) countries"
+    },
+    {
+      "countryCode": "N62",
+      "iso3Code": "N62",
+      "name": "League of Arab States"
+    },
+    {
+      "countryCode": "N63",
+      "iso3Code": "N63",
+      "name": "EU25"
+    },
+    {
+      "countryCode": "N64",
+      "iso3Code": "N64",
+      "name": "Countries of the Protocol of 16"
+    },
+    {
+      "countryCode": "N65",
+      "iso3Code": "N65",
+      "name": "GSP Beneficiaries: Turkey 2005"
+    },
+    {
+      "countryCode": "N66",
+      "iso3Code": "N66",
+      "name": "Caribbean Community (CARICOM countries)"
+    },
+    {
+      "countryCode": "N67",
+      "iso3Code": "N67",
+      "name": "Caribbean Community - CARICOM LDC members"
+    },
+    {
+      "countryCode": "N68",
+      "iso3Code": "N68",
+      "name": "Caribbean Community - MDC members"
+    },
+    {
+      "countryCode": "N69",
+      "iso3Code": "N69",
+      "name": "UEMOA"
+    },
+    {
+      "countryCode": "N72",
+      "iso3Code": "N72",
+      "name": "Forum Islands Countries"
+    },
+    {
+      "countryCode": "N73",
+      "iso3Code": "N73",
+      "name": "Caribbean Basin Trade Partnership Act : 2006"
+    },
+    {
+      "countryCode": "N74",
+      "iso3Code": "N74",
+      "name": "SADC countries excluding South Africa"
+    },
+    {
+      "countryCode": "N75",
+      "iso3Code": "N75",
+      "name": "Preferential tariff for CAFTA countries"
+    },
+    {
+      "countryCode": "N78",
+      "iso3Code": "N78",
+      "name": "AGOA beneficiaries: USA 2006"
+    },
+    {
+      "countryCode": "N79",
+      "iso3Code": "N79",
+      "name": "Preferential tariff for MSG countries"
+    },
+    {
+      "countryCode": "N80",
+      "iso3Code": "N80",
+      "name": "CIS Countries"
+    },
+    {
+      "countryCode": "N82",
+      "iso3Code": "N82",
+      "name": "GSTP 48 Signatories"
+    },
+    {
+      "countryCode": "N85",
+      "iso3Code": "N85",
+      "name": "GSTP - LDCs"
+    },
+    {
+      "countryCode": "N86",
+      "iso3Code": "N86",
+      "name": "Forum Islands Countries"
+    },
+    {
+      "countryCode": "N87",
+      "iso3Code": "N87",
+      "name": "Hong Kong, Korea Rep., Singapore, Taiwan"
+    },
+    {
+      "countryCode": "N88",
+      "iso3Code": "N88",
+      "name": "British Preferential Tariff for Canada"
+    },
+    {
+      "countryCode": "N89",
+      "iso3Code": "N89",
+      "name": "Czech Rep.,Slovakia"
+    },
+    {
+      "countryCode": "N90",
+      "iso3Code": "N90",
+      "name": "Commonwealth Caribbean Countries"
+    },
+    {
+      "countryCode": "N91",
+      "iso3Code": "N91",
+      "name": "Botswana, Namibia"
+    },
+    {
+      "countryCode": "N92",
+      "iso3Code": "N92",
+      "name": "Australia, New Zealand"
+    },
+    {
+      "countryCode": "N93",
+      "iso3Code": "N93",
+      "name": "Iceland, Liechtensten, Norway"
+    },
+    {
+      "countryCode": "N94",
+      "iso3Code": "N94",
+      "name": "Estonia, Latvia, Lithuania"
+    },
+    {
+      "countryCode": "N95",
+      "iso3Code": "N95",
+      "name": "Iran, Pakistan, Turkey"
+    },
+    {
+      "countryCode": "N96",
+      "iso3Code": "N96",
+      "name": "Trade Negotiations among Developing Countries (TND"
+    },
+    {
+      "countryCode": "N97",
+      "iso3Code": "N97",
+      "name": "Caribbean Economic Recovery Act"
+    },
+    {
+      "countryCode": 516,
+      "iso3Code": "NAM",
+      "name": "Namibia"
+    },
+    {
+      "countryCode": 562,
+      "iso3Code": "NER",
+      "name": "Niger"
+    },
+    {
+      "countryCode": 566,
+      "iso3Code": "NGA",
+      "name": "Nigeria"
+    },
+    {
+      "countryCode": 558,
+      "iso3Code": "NIC",
+      "name": "Nicaragua"
+    },
+    {
+      "countryCode": 578,
+      "iso3Code": "NOR",
+      "name": "Norway"
+    },
+    {
+      "countryCode": 524,
+      "iso3Code": "NPL",
+      "name": "Nepal"
+    },
+    {
+      "countryCode": 520,
+      "iso3Code": "NRU",
+      "name": "Nauru"
+    },
+    {
+      "countryCode": 554,
+      "iso3Code": "NZL",
+      "name": "New Zealand"
+    },
+    {
+      "countryCode": "O02",
+      "iso3Code": "O02",
+      "name": "AGOA beneficiaries: USA 2008"
+    },
+    {
+      "countryCode": "O03",
+      "iso3Code": "O03",
+      "name": "AGOA beneficiaries: USA 2009"
+    },
+    {
+      "countryCode": "O04",
+      "iso3Code": "O04",
+      "name": "AGOA beneficiaries: USA 2010"
+    },
+    {
+      "countryCode": 512,
+      "iso3Code": "OMN",
+      "name": "Oman"
+    },
+    {
+      "countryCode": "OT3",
+      "iso3Code": "OT3",
+      "name": "AGOA eligible countries for textiles and apparel"
+    },
+    {
+      "countryCode": "P00",
+      "iso3Code": "P00",
+      "name": "EU Special incentive arrangement: 2006-2008"
+    },
+    {
+      "countryCode": "P01",
+      "iso3Code": "P01",
+      "name": "Overseas countries and Territories"
+    },
+    {
+      "countryCode": "P02",
+      "iso3Code": "P02",
+      "name": "Countries fighting drug"
+    },
+    {
+      "countryCode": "P15",
+      "iso3Code": "P15",
+      "name": "Non-MFN Countries: Japan 2006"
+    },
+    {
+      "countryCode": "P21",
+      "iso3Code": "P21",
+      "name": "East African Community (EAC)"
+    },
+    {
+      "countryCode": "P22",
+      "iso3Code": "P22",
+      "name": "North American Free Trade Agreement (NAFTA)"
+    },
+    {
+      "countryCode": "P23",
+      "iso3Code": "P23",
+      "name": "Preferential tariff for CARIFORUM countries"
+    },
+    {
+      "countryCode": "P24",
+      "iso3Code": "P24",
+      "name": "GSP Beneficiaries: EU 2010"
+    },
+    {
+      "countryCode": "P25",
+      "iso3Code": "P25",
+      "name": "Botswana, Namibia, Swaziland"
+    },
+    {
+      "countryCode": "P26",
+      "iso3Code": "P26",
+      "name": "Preferential tariff for CAFTA countries 2011"
+    },
+    {
+      "countryCode": "P27",
+      "iso3Code": "P27",
+      "name": "GSP Beneficiaries: USA 2011"
+    },
+    {
+      "countryCode": "P29",
+      "iso3Code": "P29",
+      "name": "CARIFORUM - EU EPA: (CARICOM, DOM, EU)"
+    },
+    {
+      "countryCode": 586,
+      "iso3Code": "PAK",
+      "name": "Pakistan"
+    },
+    {
+      "countryCode": 591,
+      "iso3Code": "PAN",
+      "name": "Panama"
+    },
+    {
+      "countryCode": 604,
+      "iso3Code": "PER",
+      "name": "Peru"
+    },
+    {
+      "countryCode": 608,
+      "iso3Code": "PHL",
+      "name": "Philippines"
+    },
+    {
+      "countryCode": 585,
+      "iso3Code": "PLW",
+      "name": "Palau"
+    },
+    {
+      "countryCode": 598,
+      "iso3Code": "PNG",
+      "name": "Papua New Guinea"
+    },
+    {
+      "countryCode": 616,
+      "iso3Code": "POL",
+      "name": "Poland"
+    },
+    {
+      "countryCode": 408,
+      "iso3Code": "PRK",
+      "name": "Korea, Dem. Rep."
+    },
+    {
+      "countryCode": 620,
+      "iso3Code": "PRT",
+      "name": "Portugal"
+    },
+    {
+      "countryCode": 600,
+      "iso3Code": "PRY",
+      "name": "Paraguay"
+    },
+    {
+      "countryCode": 275,
+      "iso3Code": "PSE",
+      "name": "Occ.Pal.Terr"
+    },
+    {
+      "countryCode": 258,
+      "iso3Code": "PYF",
+      "name": "French Polynesia"
+    },
+    {
+      "countryCode": "Q02",
+      "iso3Code": "Q02",
+      "name": "Preferential tariff for GSTP R. of Korea 2009"
+    },
+    {
+      "countryCode": "Q06",
+      "iso3Code": "Q06",
+      "name": "Preferential tariff for SAARC 2009"
+    },
+    {
+      "countryCode": 634,
+      "iso3Code": "QAT",
+      "name": "Qatar"
+    },
+    {
+      "countryCode": "R30",
+      "iso3Code": "R30",
+      "name": "GSP Beneficiaries:Kazakhstan 2010"
+    },
+    {
+      "countryCode": "R50",
+      "iso3Code": "R50",
+      "name": "LDC Beneficiaries:Kazakhstan 2010"
+    },
+    {
+      "countryCode": 642,
+      "iso3Code": "ROM",
+      "name": "Romania"
+    },
+    {
+      "countryCode": 643,
+      "iso3Code": "RUS",
+      "name": "Russian Federation"
+    },
+    {
+      "countryCode": 646,
+      "iso3Code": "RWA",
+      "name": "Rwanda"
+    },
+    {
+      "countryCode": 682,
+      "iso3Code": "SAU",
+      "name": "Saudi Arabia"
+    },
+    {
+      "countryCode": 736,
+      "iso3Code": "SDN",
+      "name": "Fm Sudan"
+    },
+    {
+      "countryCode": 686,
+      "iso3Code": "SEN",
+      "name": "Senegal"
+    },
+    {
+      "countryCode": 891,
+      "iso3Code": "SER",
+      "name": "Serbia, FR(Serbia/Montenegro)"
+    },
+    {
+      "countryCode": 702,
+      "iso3Code": "SGP",
+      "name": "Singapore"
+    },
+    {
+      "countryCode": 90,
+      "iso3Code": "SLB",
+      "name": "Solomon Islands"
+    },
+    {
+      "countryCode": 694,
+      "iso3Code": "SLE",
+      "name": "Sierra Leone"
+    },
+    {
+      "countryCode": 222,
+      "iso3Code": "SLV",
+      "name": "El Salvador"
+    },
+    {
+      "countryCode": 674,
+      "iso3Code": "SMR",
+      "name": "San Marino"
+    },
+    {
+      "countryCode": 678,
+      "iso3Code": "STP",
+      "name": "Sao Tome and Principe"
+    },
+    {
+      "countryCode": 729,
+      "iso3Code": "SUD",
+      "name": "Sudan"
+    },
+    {
+      "countryCode": 740,
+      "iso3Code": "SUR",
+      "name": "Suriname"
+    },
+    {
+      "countryCode": 703,
+      "iso3Code": "SVK",
+      "name": "Slovak Republic"
+    },
+    {
+      "countryCode": 705,
+      "iso3Code": "SVN",
+      "name": "Slovenia"
+    },
+    {
+      "countryCode": 752,
+      "iso3Code": "SWE",
+      "name": "Sweden"
+    },
+    {
+      "countryCode": 748,
+      "iso3Code": "SWZ",
+      "name": "Swaziland"
+    },
+    {
+      "countryCode": 690,
+      "iso3Code": "SYC",
+      "name": "Seychelles"
+    },
+    {
+      "countryCode": 760,
+      "iso3Code": "SYR",
+      "name": "Syrian Arab Republic"
+    },
+    {
+      "countryCode": "T00",
+      "iso3Code": "T00",
+      "name": "Trans-Pacific Strategic Ec. Prtnrshp. Agrmnt."
+    },
+    {
+      "countryCode": 148,
+      "iso3Code": "TCD",
+      "name": "Chad"
+    },
+    {
+      "countryCode": 768,
+      "iso3Code": "TGO",
+      "name": "Togo"
+    },
+    {
+      "countryCode": 764,
+      "iso3Code": "THA",
+      "name": "Thailand"
+    },
+    {
+      "countryCode": 762,
+      "iso3Code": "TJK",
+      "name": "Tajikistan"
+    },
+    {
+      "countryCode": 795,
+      "iso3Code": "TKM",
+      "name": "Turkmenistan"
+    },
+    {
+      "countryCode": 626,
+      "iso3Code": "TMP",
+      "name": "East Timor"
+    },
+    {
+      "countryCode": 776,
+      "iso3Code": "TON",
+      "name": "Tonga"
+    },
+    {
+      "countryCode": 780,
+      "iso3Code": "TTO",
+      "name": "Trinidad and Tobago"
+    },
+    {
+      "countryCode": 788,
+      "iso3Code": "TUN",
+      "name": "Tunisia"
+    },
+    {
+      "countryCode": 792,
+      "iso3Code": "TUR",
+      "name": "Turkey"
+    },
+    {
+      "countryCode": 798,
+      "iso3Code": "TUV",
+      "name": "Tuvalu"
+    },
+    {
+      "countryCode": 158,
+      "iso3Code": "TWN",
+      "name": "Taiwan, China"
+    },
+    {
+      "countryCode": 834,
+      "iso3Code": "TZA",
+      "name": "Tanzania"
+    },
+    {
+      "countryCode": 800,
+      "iso3Code": "UGA",
+      "name": "Uganda"
+    },
+    {
+      "countryCode": 804,
+      "iso3Code": "UKR",
+      "name": "Ukraine"
+    },
+    {
+      "countryCode": 898,
+      "iso3Code": "UNS",
+      "name": "Unspecified"
+    },
+    {
+      "countryCode": 858,
+      "iso3Code": "URY",
+      "name": "Uruguay"
+    },
+    {
+      "countryCode": 840,
+      "iso3Code": "USA",
+      "name": "United States"
+    },
+    {
+      "countryCode": 860,
+      "iso3Code": "UZB",
+      "name": "Uzbekistan"
+    },
+    {
+      "countryCode": 670,
+      "iso3Code": "VCT",
+      "name": "St. Vincent and the Grenadines"
+    },
+    {
+      "countryCode": 862,
+      "iso3Code": "VEN",
+      "name": "Venezuela"
+    },
+    {
+      "countryCode": 704,
+      "iso3Code": "VNM",
+      "name": "Vietnam"
+    },
+    {
+      "countryCode": 548,
+      "iso3Code": "VUT",
+      "name": "Vanuatu"
+    },
+    {
+      "countryCode": 882,
+      "iso3Code": "WSM",
+      "name": "Samoa"
+    },
+    {
+      "countryCode": 887,
+      "iso3Code": "YEM",
+      "name": "Yemen"
+    },
+    {
+      "countryCode": 890,
+      "iso3Code": "YUG",
+      "name": "Yugoslavia,FR(Serbia/Montenegr"
+    },
+    {
+      "countryCode": 710,
+      "iso3Code": "ZAF",
+      "name": "South Africa"
+    },
+    {
+      "countryCode": 180,
+      "iso3Code": "ZAR",
+      "name": "Congo, Dem. Rep."
+    },
+    {
+      "countryCode": 894,
+      "iso3Code": "ZMB",
+      "name": "Zambia"
+    },
+    {
+      "countryCode": 716,
+      "iso3Code": "ZWE",
+      "name": "Zimbabwe"
+    }
+  ]
